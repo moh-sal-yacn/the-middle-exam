@@ -1,0 +1,16 @@
+header {
+    a {
+        color: black !important;
+    }
+
+    .signBtn {
+        display: inline !important;
+    }
+}
+
+.hero {
+    p {
+        font-size: 3rem !important;
+        color: ;
+    }
+}
